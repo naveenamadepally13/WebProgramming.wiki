@@ -20,7 +20,8 @@ WebStorm, GitHub
 
 ### Introduction:
 
-The HTML page will display the step by step documentation for the git repository creation for Web/Mobile Programming Course, including the screenshots and a youtube video linked in the page. Webstorm IDE installation.
+1. The HTML page will display the step by step documentation for the git repository creation for Web/Mobile Programming Course, including the screenshots, onclick of the images the image should open it's location in git repository and a relevant youtube video with play and pause option is linked in the page.
+2. Modify a google page template according to the specification provided.
 
 ### Design/Implementation:
 
@@ -47,6 +48,7 @@ The HTML page will display the step by step documentation for the git repository
 
 **Git documentation HTML page:** 
 1. The documentation HTML page is designed such the it consists of paragraphs, headings, unordered list, an ordered list,      more than one div & span elements, at least four block and inline elements. 
+2. Relevant YouTube video with controls like play, pause, etc. 
 
 **Google template modification** 
 1. In google page template added notification icon and profile image.
