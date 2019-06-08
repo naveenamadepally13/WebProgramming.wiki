@@ -54,7 +54,7 @@ WebStorm, GitHub
 1. In google page template added notification icon and profile image.
 2. Added recently opened tabs using div element.
  
-###Code:
+### Code:
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/index.html_1.PNG)
 
