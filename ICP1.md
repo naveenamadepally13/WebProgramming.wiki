@@ -68,8 +68,7 @@ WebStorm, GitHub
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/google_code2.PNG)
 
-
-###Screenshots:
+### Screenshots:
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/11.PNG)
 
@@ -83,6 +82,6 @@ WebStorm, GitHub
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/google_html.PNG)
 
-###Conclusion:
+### Conclusion:
 
 While working on this assignment I have learned about using git repository and webstrom IDE. Also learned designing a web page using HTML and CSS
