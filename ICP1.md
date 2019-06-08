@@ -44,74 +44,16 @@ The HTML page will display the step by step documentation for the git repository
 1. Clone the index.html page template provided into the ICP1 directory.
 
 **UI Design:**
- 
-The HTML page is designed such the it consists of 
+
+**Git documentation HTML page:** 
+1. The documentation HTML page is designed such the it consists of paragraphs, headings, unordered list, an ordered list,      more than one div & span elements, at least four block and inline elements. 
+
+**Google template modification** 
+1. In google page template added notification icon and profile image.
+2. Added recently opened tabs using div element.
  
 **Code:**
 
-**Customer Service:**
-
-We have implemented service for accessing Rest API.
-
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/service1.png)
-
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/service.png)
-
-**DBConfig:**
-
-Configured Express in the file and created server on port 4000. Added connection string of DB in the file.
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/dbconfig.png)
-
-**Customer Model:**
-
-In this file we have created model for mongoDB collection for customers
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/dbschema.png)
-
-**Customer Route:**
-
-In this file we have added routes for accessing customer data via REST API.
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_route.png)
-
-**Customer List and Delete**
-
-This file contains the logic to display all the customers and delete any customer from DB.
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_ts.png)
-
-**Create Customer**
-
-This file has logic to create new customer and store it in DB
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/create_ts.png)
-
-**Update Customer**
-
-This file contains logic to update the existing customer data and store the same in DB.
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_ts.png)
-
-**Contribution**
-
-**Naveena Madepally -17**
-
-1. Setup the project repository.
-
-2. Added DB configs and server configuration in project.
-
-3. Implemented Update and delete functionality.
-
-4.Added UI for customer details grid.
-
-5. Documentation. 
-
-**Neha Navgale - 19**
-
-1. Setup the APP and basic installations.
-
-2. Created mongoDB cluster and added schema and routing in project.
-
-3. Implemented add and list functionality
-
-4. Added UI for customer add form.
-
-5. Documentation
-
+**Screenshots**
 **Conclusion:**
 While working on this assignment we learned about creating REST API using Node and perform CRUD operation from angular application.
