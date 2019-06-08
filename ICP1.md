@@ -2,7 +2,7 @@
 
 **Name**: Naveena Madepally **Class ID**: 8
 
-### Assignment Objective:
+### ICP Objective:
 
 The purpose of this ICP is to :
 1. Develop a html page that displays documentation for the git repository creation for Web/Mobile Programming Course.
