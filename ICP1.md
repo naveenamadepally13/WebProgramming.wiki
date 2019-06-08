@@ -54,8 +54,35 @@ WebStorm, GitHub
 1. In google page template added notification icon and profile image.
 2. Added recently opened tabs using div element.
  
-**Code:**
+###Code:
 
-**Screenshots**
-**Conclusion:**
-While working on this assignment we learned about creating REST API using Node and perform CRUD operation from angular application.
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/index.html_1.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/index.html_2.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/index.html_3.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/index.html_4.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/google_code1.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/google_code2.PNG)
+
+
+###Screenshots:
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/11.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/12.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/13.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/14.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/15.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP1/source/google_html.PNG)
+
+###Conclusion:
+
+While working on this assignment I have learned about using git repository and webstrom IDE. Also learned designing a web page using HTML and CSS
