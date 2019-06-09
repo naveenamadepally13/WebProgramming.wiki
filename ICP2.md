@@ -34,13 +34,32 @@ The calculator page is modified such that by adding bootstrap and css classes ma
 Created a sample resume page similar to the template provided using html,css and bootstrap and made it responsive too.Added the images provided.It contains name and designation of student along with profile picture,Featured work including images and links.
  
 ### Code:
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/calc1.PNG)
 
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/calc2.PNG)
 
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/rwd1.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/rwd2.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/rwd3.PNG)
 
 ### Screenshots:
 
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/calc3.PNG)
 
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/calc4.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/rwd4.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/rwd5.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/rwd6.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/rwd7.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP2/screenshots/rwd8.PNG)
 
 ### Conclusion:
 
-While working on this assignment I have learned about using git repository and webstrom IDE. Also learned designing a web page using HTML and CSS
+While working on this assignment I have learned about using HTML, JavaScript, CSS, Bootstrap, RWD concept and there usage.
