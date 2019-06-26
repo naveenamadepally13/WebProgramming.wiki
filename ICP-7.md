@@ -1,4 +1,4 @@
-# ICP2
+# ICP7
 
 **Name**: Naveena Madepally **Class ID**: 8
 
@@ -33,27 +33,43 @@ It has a form that will all to insert the book details into database.
  
 ### Code:
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/code1.PNG)
+
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/code2.PNG)
+
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/code3.PNG)
+
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/code4.PNG)
+
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/code5.PNG)
 
+### Code Link:
 
+ https://github.com/naveenamadepally13/WebProgramming/tree/master/ICP7/MEAN_Stack_App
 
 ### Screenshots:
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/add1.PNG)
 
-![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/add1.PNG)
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/add2.PNG)
 
-![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/add1.PNG)
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/get1.PNG)
 
-![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/add1.PNG)
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/get2.PNG)
 
-![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/add1.PNG)
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/get3.PNG)
 
-![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/add1.PNG)
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/get4.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/get5.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/get6.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/get7.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/ICP7/get8.PNG)
+
+
 
 ### Conclusion:
 
-While working on this assignment I have learned about using HTML, JavaScript, CSS, Bootstrap, RWD concept and there usage.
+While working on this assignment I have learned about using MEAN stack development.
