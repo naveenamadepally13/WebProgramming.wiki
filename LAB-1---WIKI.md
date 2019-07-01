@@ -50,7 +50,7 @@ In task-3 a responsive website for displaying knowledge graph for a searched tex
 ### Code for task 1:
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code1.PNG)
 
-![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code2.PNG)
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code2.png)
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code3.PNG)
 
