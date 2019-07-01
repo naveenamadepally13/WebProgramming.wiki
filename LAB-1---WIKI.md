@@ -106,6 +106,14 @@ In task-3 a responsive website for displaying knowledge graph for a searched tex
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img15.PNG)
 
+###Source Code URL:
+
+https://github.com/naveenamadepally13/WebProgramming/tree/master/Lab1
+
+###Video URL:
+
+https://www.youtube.com/watch?v=NBVxD7xiUKU&feature=youtu.be
+
 ### Conclusion:
 
 While working on this assignment I have learned about using git repository and webstrom IDE. Also learned designing a web page using HTML and CSS
