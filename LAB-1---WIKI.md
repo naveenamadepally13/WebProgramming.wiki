@@ -71,6 +71,41 @@ In task-3 a responsive website for displaying knowledge graph for a searched tex
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img5.PNG)
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img7.PNG)
+
+### Code for task 2:
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code5.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code6.png)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code7.PNG)
+
+### Screenshots for task 2:
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img8.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img9.png)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img10.PNG)
+
+### Code for task 2:
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code8.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code9.png)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/code19.PNG)
+
+### Screenshots for task 2:
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img11.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img12.png)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img13.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img14.PNG)
+
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab1/screenshots/img15.PNG)
+
 ### Conclusion:
 
 While working on this assignment I have learned about using git repository and webstrom IDE. Also learned designing a web page using HTML and CSS
