@@ -114,8 +114,19 @@ App login details are stores in firebase and integrated facebook social login.
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab2/screenshots/taskk1-screenshot2.jpeg)
 
 ###Source Code URL:
-https://github.com/naveenamadepally13/WebProgramming/tree/master/Lab1
+
+https://github.com/naveenamadepally13/WebProgramming/tree/master/Lab2
+
 ###Video URL:
-https://www.youtube.com/watch?v=NBVxD7xiUKU&feature=youtu.be
+
+Mean Stack Video URL:
+
+https://youtu.be/M6mV9Ab-9fs
+
+Android APP Video URL:
+
+https://youtu.be/rdJbvAkV-4w
+
 Conclusion:
+
 While working on this assignment I have learned about MEAN stack and android developmet.
