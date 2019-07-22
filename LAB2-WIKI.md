@@ -78,6 +78,7 @@ App login details are stores in firebase and integrated facebook social login.
 
 ![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab2/screenshots/task1-code8.PNG)
 
+![](https://raw.githubusercontent.com/naveenamadepally13/WebProgramming/master/Lab2/screenshots/db.PNG)
 
 **Screenshots for task 1:**
 
